@@ -1,0 +1,9 @@
+{|
+! Name/Email !! Username !! Role
+|-
+| [mailto:pawel.krzesniak@gmail.com Paweł Krześniak] || [https://github.com/immon immon] || Project Owner
+|-
+| [mailto:rwahl@gmx.de Ronald Wahl] || rwahl || Developer
+|-
+| [mailto:o.e.ekker@gmail.com Onno Ekker] || [https://github.com/oeekker oeekker] || Active Developer
+|}
