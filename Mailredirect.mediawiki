@@ -1,0 +1,37 @@
+__NOTOC__
+The '''Mailredirect extension''' for [http://www.mozilla.org/projects/thunderbird/ Mozilla Thunderbird] (version 0.7 and above) and Mozilla Client adds ability to redirect one or more emails to one or more recipients.<br/>
+The feature of email ''redirecting'' is also known as ''bouncing''.<br/>
+The extension is an answer for [https://bugzilla.mozilla.org/show_bug.cgi?id=12916 bug #12916].
+
+
+=== Who wants this extension? ===
+
+In office environment there is sometimes a need to forward email with original headers to somebody else. If <span style="text-decoration: underline;">forward</span> or <span style="text-decoration: underline;">edit as new</span> command is used, headers are very different comparing to original message (other ''From'', ''Message-Id'', ''Date'' fields).
+If you use '''Mailredirect extension''' headers are not changed, so recipient of redirected mail has almost original message.
+In practice all important headers in redirected message are identical to original one (''From'',
+''CC'', ''Message-Id'', ''Date'').
+
+People who are "sorting" incoming to company emails are the first users who would like to use '''Mailredirect extension'''.
+
+I think every experienced e-mail user will appreciate '''Mailredirect extension'''.
+
+If above description is not clear for you, take a look at the [https://bugzilla.mozilla.org/show_bug.cgi?id=12916#c0" original one].
+
+
+=== How it works ===
+
+When redirecting email, body and headers are leaved untouched, so fields like ''Received:'', ''From:'', ''To:'' in redirected message are the same as in original one.<br/>
+However redirected mail differs a bit from original one. A few new headers are added: ''Resent-From:'', ''Resent-To:'', ''Resent-Date:'', ''Resent-Message-Id:'' and ''Resent-User-Agent:'' which allow to identify redirected mails.<br/>
+For more details about the redirecting feature and discussion about it go to [https://bugzilla.mozilla.org/show_bug.cgi?id=12916 bug #12916 page] on [https://bugzilla.mozilla.org/ bugzilla]. You can also take a look at [http://www.ietf.org/rfc/rfc2822.txt RFC 2822] section 3.6.6.
+
+
+=== Thunderbird 3.x support ===
+
+Thunderbird 2.x is no longer supported. For installing the extension on Thunderbird 3.x or newer follow the steps on the installation page.
+
+
+=== Contact ===
+
+If you have any comments, wishes or bug reports contact me by one of following methods:
+* register and send email to mailing list
+* mail the author
