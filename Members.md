@@ -9,7 +9,7 @@
   <tbody>
     <tr>
       <td><a href="mailto:pawel.krzesniak@gmail.com">Paweł Krześniak</a></td>
-      <td><a href="https://github.com/immon">immon</a></td>
+      <td><a href="https://github.com/immon">krzesniak</a></td>
       <td>Project Owner</td>
     </tr>
     <tr>
