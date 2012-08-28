@@ -34,4 +34,4 @@ Thunderbird 2.x is no longer supported. For installing the extension on Thunderb
 
 If you have any comments, wishes or bug reports contact me by one of following methods:
 * register and send email to mailing list
-* mail the author
+* mail the [[members|author]]
