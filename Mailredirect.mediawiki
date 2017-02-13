@@ -1,5 +1,5 @@
 __NOTOC__
-The '''Mailredirect extension''' for [http://www.mozilla.org/projects/thunderbird/ Mozilla Thunderbird] (version 5.0 and above) and Mozilla Client adds ability to redirect one or more emails to one or more recipients.<br/>
+The '''Mailredirect extension''' for [http://www.mozilla.org/projects/thunderbird/ Mozilla Thunderbird] (version 6.0 and above) and Mozilla Client adds ability to redirect one or more emails to one or more recipients.<br/>
 The feature of email ''redirecting'' is also known as ''bouncing''.<br/>
 The extension is an answer for [https://bugzilla.mozilla.org/show_bug.cgi?id=12916 bug #12916].
 
