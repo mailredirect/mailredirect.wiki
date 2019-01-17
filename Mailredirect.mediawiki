@@ -1,6 +1,6 @@
 __NOTOC__
 The '''Mailredirect extension''' for [http://www.mozilla.org/projects/thunderbird/ Mozilla Thunderbird] and SeaMonkey adds ability to redirect one or more emails to one or more recipients.<br/>
-The feature of email ''redirecting'' is also known as ''bouncing''.<br/>
+The feature of email ''redirecting'' is also known as ''remailing'' or ''resending''.<br/>
 The extension is an answer for [https://bugzilla.mozilla.org/show_bug.cgi?id=12916 bug #12916].
 
 
