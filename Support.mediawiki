@@ -4,7 +4,7 @@ look at the list archives to see if your problem has been reported before.
 
 If the problem has been reported before, you can follow up on the mailing list. If it isn't,
 you can report it either there, or create a [https://sourceforge.net/p/mailredirect/tickets/ ticket].
-For me to be able to investigate your issue I need two pieces of information: [[#Troubleshooting Information]] and contents of the [[#Error Console]].
+For me to be able to investigate your issue I need two pieces of information: [[Support#troubleshooting-information|Troubleshooting Information]] and contents of the [[Support#error-console|Error Console]].
 
 
 === Troubleshooting Information ===
