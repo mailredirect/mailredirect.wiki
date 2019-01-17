@@ -27,7 +27,7 @@ For more details about the redirecting feature and discussion about it go to [ht
 
 === Support ===
 
-Thunderbird &lt; 6.0 is no longer supported. For installing the extension on Thunderbird 6.0 or newer follow the steps on the installation page. For installing the extension on older versions of Thunderbird, try to download an older version of the extension [http://sourceforge.net/p/mailredirect/download/ci/master/tree/ here]. SeaMonkey is supported as well. 
+For installing the extension on Thunderbird follow the steps on the installation page. SeaMonkey is supported as well. 
 
 
 === Contact ===
